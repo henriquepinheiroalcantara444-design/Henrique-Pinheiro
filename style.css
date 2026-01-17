@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* FUNDO */
+body {
+    background-color: #0b7a3b;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+    background-color: #083a1d;
+    padding: 25px;
+    text-align: center;
+}
+
+.logo {
+    max-width: 180px;
+}
+
+/* MENU */
+.menu {
+    background-color: #0b7a3b;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: 600;
+}
+
+.menu a:hover {
+    background-color: #095c2d;
+}
+
+/* SEÇÕES PADRÃO */
+.section {
+    background-color: #fff;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 45px 35px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+/* TÍTULOS */
+.section h2,
+#servicos h2 {
+    text-align: center;
+    color: #0b7a3b;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    font-size: 28px;
+    position: relative;
+}
+
+.section h2::after,
+#servicos h2::after {
+    content: "";
+    width: 90px;
+    height: 4px;
+    background-color: #0b7a3b;
+    display: block;
+    margin: 15px auto 0;
+    border-radius: 10px;
+}
+
+/* SOBRE */
+#sobre p {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+/* SERVIÇOS FULL WIDTH */
+#servicos {
+    width: 100%;
+    padding: 70px 35px;
+    background-image: url("https://jobway.com.br/wp-content/uploads/2023/11/post-5-assistencia-celular-1024x631.webp");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+#servicos::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+}
+
+#servicos > * {
+    position: relative;
+    z-index: 2;
+}
+
+#servicos h2 {
+    color: #fff;
+}
+
+#servicos h2::after {
+    background-color: #fff;
+}
+
+.servicos {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.servico {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.servico h3 {
+    color: #0b7a3b;
+    margin-bottom: 10px;
+}
+
+/* CONTATO */
+.telefone,
+.instagram {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+    flex-wrap: wrap;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.icon {
+    width: 22px;
+    height: 22px;
+}
+
+/* INSTAGRAM CORES */
+.instagram a {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.ig-nome {
+    color: #000;
+}
+
+.ig-user {
+    color: #0b7a3b;
+}
+
+/* WHATSAPP FLUTUANTE */
+.whatsapp-flutuante {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    z-index: 1000;
+}
+
+.whatsapp-flutuante img {
+    width: 32px;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #083a1d;
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+    margin-top: 60px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .menu ul {
+        flex-direction: column;
+    }
+
+    .section {
+        margin: 30px 15px;
+        padding: 30px 20px;
+    }
+
+    #servicos {
+        padding: 60px 20px;
+    }
+}
